@@ -1,0 +1,18 @@
+[package]
+name = "cloudboard"
+version = "0.1.0"
+edition = "2021"
+description = "Unofficial desktop dashboard for Cloudflare built with Rust and egui"
+license = "MIT"
+repository = "https://github.com/vyquocvu/cloudboard"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+egui_extras = "0.31"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+directories = "6"
+thiserror = "2"
